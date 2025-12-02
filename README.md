@@ -71,15 +71,15 @@ Tracks churn details.
 
 ## Key Analysis Performed
 
-* ✅ **Total Customers Count**
-* ✅ **Total Churned Customers**
-* ✅ **Overall Churn Rate**
-* ✅ **Churn by Plan Type**
-* ✅ **Churn by City**
-* ✅ **Average Charges of Churned Users**
-* ✅ **Active Customers List**
-* ✅ **Revenue Lost Due to Churn**
-* ✅ **Month-wise Churn Trend**
+*  **Total Customers Count**
+*  **Total Churned Customers**
+*  **Overall Churn Rate**
+*  **Churn by Plan Type**
+*  **Churn by City**
+*  **Average Charges of Churned Users**
+*  **Active Customers List**
+*  **Revenue Lost Due to Churn**
+*  **Month-wise Churn Trend**
 
 ---
 
@@ -118,12 +118,12 @@ I used a **LEFT JOIN between customers and churn_status** and calculated:
 
 ## Q. What SQL concepts did you use in this project?
 
-✅ Joins
-✅ Primary & Foreign Keys
-✅ Aggregate functions (COUNT, AVG, SUM)
-✅ Subqueries
-✅ Group By & Order By
-✅ Date functions (MONTH)
+ Joins
+ Primary & Foreign Keys
+ Aggregate functions (COUNT, AVG, SUM)
+ Subqueries
+ Group By & Order By
+ Date functions (MONTH)
 
 ---
 
@@ -154,19 +154,19 @@ Customers whose IDs do **not appear in the churn_status table**.
 
 ## Q. What business actions can be taken based on your analysis?
 
-✅ Improve Premium plan pricing
-✅ Target high-churn cities with retention offers
-✅ Improve service quality
-✅ Offer loyalty discounts
+ Improve Premium plan pricing
+ Target high-churn cities with retention offers
+ Improve service quality
+ Offer loyalty discounts
 
 ---
 
 ## Q. If the dataset grows to 10 million records, what will you do?
 
-✅ Add indexes on `customer_id`
-✅ Optimize joins
-✅ Use partitioning
-✅ Avoid unnecessary SELECT *
+ Add indexes on `customer_id`
+ Optimize joins
+ Use partitioning
+ Avoid unnecessary SELECT *
 
 ---
 
@@ -187,12 +187,12 @@ To improve **customer retention**, reduce **revenue loss**, enhance **customer s
 
 
 **Q: What did you learn from this project?**
-✅ I learned how to convert raw business data into meaningful insights using SQL.
+ I learned how to convert raw business data into meaningful insights using SQL.
 
 **Q: How does this project help your career?**
-✅ It strengthened my data analysis skills and improved my understanding of real-world business KPIs.
+ It strengthened my data analysis skills and improved my understanding of real-world business KPIs.
 
 **Q: Is this project industry relevant?**
-✅ Yes, churn analysis is used in telecom, SaaS, OTT platforms, finance, and e-commerce.
+ Yes, churn analysis is used in telecom, SaaS, OTT platforms, finance, and e-commerce.
 
 ---
